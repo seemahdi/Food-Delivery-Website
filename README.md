@@ -60,6 +60,6 @@ To set up this project locally:
 - **Create a new branch**: (git checkout -b feature-name).
 - **Make your changes and commit them**: (git commit -m 'Add new feature').
 - **Push to the branch**:(git push origin feature-name).
-- **Open a Pull Request.**: 
+- **Open a Pull Request**
 
 ---
